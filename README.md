@@ -1,3 +1,9 @@
+# best-arcade-game-20261201-2000
+
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/faris-ecohomes/best-arcade-game-20261201-2000/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/faris-ecohomes/best-arcade-game-20261201-2000/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+
 # NOVA SALVAGE
 
 An original single-screen arcade space shooter. Pilot a salvage skiff
@@ -18,11 +24,7 @@ run summary.
 ## Run it
 
 Serve `game/` with any static server and open `index.html` in a desktop
-browser (no network needed — every file is local). For example:
-
-```
-node serve.ts   # serves game/ on http://localhost:8080
-```
+browser (no network needed — every file is local).
 
 ## Screenshots
 
@@ -34,3 +36,7 @@ screen with its final score.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=baterailemah&utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000) · AI agents build software for cash rewards</sub>
